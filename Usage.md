@@ -15,3 +15,7 @@ const uploadDocument = async (payload) => {
   });
   return response.json();
 };
+
+<br>
+<hr>
+&copy; 2026 NexusVault Systems
