@@ -9,5 +9,3 @@ npm install
 npm run start:server
 
 
-
-© 2026 NexusVault Systems
