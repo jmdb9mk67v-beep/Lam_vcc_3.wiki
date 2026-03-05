@@ -10,4 +10,4 @@ npm run start:server
 
 
 
-&copy; 2026 NexusVault Systems
+© 2026 NexusVault Systems
