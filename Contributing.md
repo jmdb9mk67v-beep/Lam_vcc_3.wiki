@@ -12,7 +12,3 @@ We maintain a strict enterprise workflow for all code contributions:
 
 5. Open a Pull Request for senior developer review.
 
-
-<br>
-<hr>
-&copy; 2026 NexusVault Systems
