@@ -9,6 +9,5 @@ npm install
 npm run start:server
 
 
-<br>
-<hr>
+
 &copy; 2026 NexusVault Systems
