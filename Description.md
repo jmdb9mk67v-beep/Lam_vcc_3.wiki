@@ -4,6 +4,3 @@
 
 It utilizes advanced encryption protocols at rest and in transit to ensure zero-trust data compliance across all routing channels.
 
-<br>
-<hr>
-&copy; 2026 NexusVault Systems
