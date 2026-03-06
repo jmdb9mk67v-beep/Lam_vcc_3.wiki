@@ -31,3 +31,6 @@ const uploadDocument = async (payload) => {
     throw error;
   }
 };
+
+
+*This software is distributed under the [MIT License](https://github.com/jmdb9mk67v-beep/Lam_vcc_3/blob/main/LICENSE).
